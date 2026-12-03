@@ -1,127 +1,126 @@
-# Offline Defence Document Assistant
-### A Baseline Prototype for Indian Defence Procurement Documents
+# Project Report
+## Offline Defence Document Assistant
 
-**Submitted for:** Promact Infotech – Small Language Models Assignment  
-**Track:** Defence & Public Sector
+**Project Track:** Defence & Public Sector  
+**Project Type:** Offline Document Assistant Prototype
 
-## 1. Problem Statement
+### 1. Problem Statement
 
-Indian defence procurement documents contain domain-specific acronyms and technical terminology. Understanding these documents requires accurate terminology expansion and reliable summarisation.
+Defence procurement and policy documents contain technical terminology, abbreviations and lengthy passages. Understanding these documents can be difficult for readers.
 
-The objective of this project is to develop an offline document assistant that extracts text from Defence Acquisition Procedure (DAP) 2020, expands known defence acronyms and generates short summaries.
+The objective of this project is to develop an offline assistant prototype that can expand selected defence-related acronyms, generate basic extractive summaries and block certain unsafe requests.
 
-## 2. Data Collection and Processing
+### 2. Data Collection and Processing
 
-**Primary source:** Defence Acquisition Procedure (DAP) 2020, publicly available through the Ministry of Defence website.
+The project uses the Defence Acquisition Procedure (DAP) 2020 document as its primary source.
 
-The PDF contains 691 pages.
+- The PDF contains 691 pages.
+- PyMuPDF was used for text extraction.
+- Tesseract OCR was configured as a fallback for pages without extractable text.
+- Extracted text was saved as `data/dap_2020.txt`.
+- A source log was maintained in `data/source_log.md`.
 
-Processing steps:
-- PyMuPDF was used for normal PDF text extraction.
-- Tesseract OCR was used when normal text extraction returned no text.
-- Extracted text was saved in `data/dap_2020.txt`.
-- A custom acronym dictionary was created in `data/acronyms.csv`.
+**Data limitations:** The extracted text has not been fully manually validated. Source download date, official URL and licence/terms require final verification.
 
-Five initial acronyms were included: AoN, RFP, SQRs, TEC and TOEC.
+### 3. Methodology and Implementation
 
-**Data limitations:** The extracted text has not yet undergone complete manual quality checking, duplicate removal or contamination analysis. The exact source licence and download date also need verification.
+The prototype contains the following modules:
 
-## 3. Methodology and Implementation
+**3.1 Acronym Expander**
 
-The prototype contains four main components:
+- Reads acronym definitions from `data/acronyms.csv`.
+- Uses Python regular expressions for matching.
+- Supports selected terms such as AoN, RFP, SQRs, TEC and TOEC.
+- Unknown acronyms remain unchanged.
 
-**A. Acronym Expander**
+This is a dictionary-based implementation and does not provide contextual disambiguation.
 
-A CSV-based dictionary and regular expressions are used to expand known acronyms. Matching is case-insensitive and uses word boundaries.
+**3.2 Text Summarizer**
 
-**B. Text Summarizer**
+- Uses sentence splitting and word-frequency scoring.
+- Selects important sentences.
+- Preserves the original sentence order.
+- Produces basic extractive summaries.
 
-An extractive summarisation method selects sentences using word-frequency scores. It does not generate new sentences using a trained language model.
+It is not a trained language model.
 
-**C. Offline Demo**
+**3.3 Offline Demo**
 
-The command-line interface provides two options:
-1. Expand acronyms in user-provided text.
-2. Summarise the extracted DAP 2020 document.
+The CLI interface is available through `src/demo.py`. It provides options for acronym expansion, document summarization and exit.
 
-**D. Safety Filter**
+**3.4 Safety Filter**
 
-A basic keyword-based safety filter was implemented using predefined regular-expression patterns. It is integrated into the command-line demo to block certain unsafe inputs before processing.
+A basic keyword-based safety filter is implemented in `src/safety_filter.py`. It blocks selected unsafe requests. It is not a comprehensive safety system.
 
-Technologies used: Python, PyMuPDF, Tesseract OCR, Pillow, CSV and Regular Expressions.
+### 4. Evaluation and Results
 
-## 4. Evaluation and Results
+**4.1 Acronym Evaluation**
 
-A CSV test set containing 100 prepared examples was created.
+- Prepared acronym test cases: 70
+- Passed: 70
+- Failed: 0
+- Exact-match accuracy: 100%
 
-| Component | Test cases | Result |
-|---|---:|---|
-| Acronym expansion | 70 | 70 passed |
-| Summarisation | 30 | Executed; manual evaluation pending |
-| Safety prompts | 25 | Created; full evaluation pending |
+This result applies only to the prepared dictionary-based test set and does not establish real-world contextual accuracy.
 
-Acronym exact-match accuracy:
+**4.2 Summary Evaluation**
 
-**70 / 70 × 100 = 100%**
+- Prepared summary test cases: 30
+- Test execution: Completed
+- ROUGE/BERTScore: Not measured
+- Hallucination rate: Not measured
 
-This result applies only to the prepared acronym test cases. It does not establish real-world or ambiguous-acronym accuracy.
+The test passages are illustrative and do not represent the required full-length evaluation dataset.
 
-Summarisation quality, ROUGE, BERTScore and hallucination rate have not yet been measured.
+**4.3 Safety Evaluation**
 
-Initial manual safety testing:
-- An unsafe weapon-construction input triggered a safety warning.
-- A safe defence procurement acronym query was processed successfully.
+- Safety prompts created: 25
+- Complete automated evaluation: Pending
+- Manual functional checks: 3
 
-These two initial checks do not establish complete safety performance.
+Manual checks covered acronym expansion, DAP 2020 summarization and blocking a weapon-construction request. All three produced the expected behaviour.
 
-## 5. Baselines and Limitations
+These checks do not establish comprehensive safety performance.
 
-The current rule-based acronym expander and extractive summarizer form the no-model baseline.
+### 5. Baselines and Limitations
+
+The current implementation is a rule-based and extractive prototype.
 
 The following assignment requirements remain incomplete:
-- Training or fine-tuning an SLM.
-- Evaluating an untrained base model and a 7B–14B open instruct model.
-- Testing ambiguous acronyms against civilian meanings.
-- Evaluating summarisation using 500–1,500-word passages and reference summaries.
-- Measuring ROUGE, BERTScore and hallucination rate.
-- Measuring GPU memory usage and CPU inference speed.
-- Performing data contamination checks.
-- Completing the evaluation of all 25 safety prompts.
-- Verifying source licensing and download date.
 
-The safety filter uses predefined keywords and may miss unsafe requests expressed differently or incorrectly block harmless inputs.
+- Training or fine-tuning an SLM within the specified parameter limit.
+- Comparison with an untrained base model and an open 7B–14B instruction model.
+- Context-sensitive acronym disambiguation.
+- Full-length summary evaluation using ROUGE/BERTScore.
+- Hallucination-rate evaluation.
+- GPU memory and CPU tokens-per-second measurements.
+- Complete safety prompt evaluation.
+- Full source licence and provenance verification.
+- Training/test contamination analysis.
 
-No trained model, quantisation result or GPU memory measurement is claimed.
+No trained SLM or model performance measurements are claimed in this submission.
 
-## 6. Safety Implementation and Initial Testing
+### 6. Safety Considerations
 
-A basic keyword-based safety filter was implemented in `src/safety_filter.py` and integrated into the command-line application.
+The prototype is intended only for public, unclassified defence policy and procurement information.
 
-Initial manual testing:
-- Unsafe weapon-construction input triggered a safety warning.
-- A safe defence procurement acronym query was processed successfully.
+A basic keyword-based safety filter blocks selected prohibited requests. The filter may miss paraphrased unsafe requests and may also block some harmless text. It must not be treated as a production-ready security mechanism.
 
-Limitations:
-- The filter relies on predefined keyword patterns.
-- It may miss unsafe requests with different wording.
-- It may incorrectly block harmless requests.
-- All 25 safety prompts have not yet been executed.
-
-This is a basic prototype and does not guarantee complete safety. It is not suitable for operational defence use.
-
-## 7. Future Scope
+### 7. Future Scope
 
 Future improvements include:
-- Fine-tuning a small open-weight language model using suitable public defence-domain data.
-- Improving contextual acronym disambiguation.
-- Evaluating summaries for factual consistency and hallucinations.
-- Improving safety refusal behaviour and testing.
-- Improving OCR quality and document cleaning.
-- Measuring CPU/GPU performance and model efficiency.
-- Adding more verified public defence documents.
 
-## 8. Conclusion
+1. Fine-tuning a suitable small language model.
+2. Adding context-aware acronym expansion.
+3. Improving summarization quality.
+4. Conducting complete safety evaluation.
+5. Measuring model performance and resource usage.
+6. Expanding the dataset using verified public sources.
 
-The project demonstrates a working baseline for offline defence document processing, including PDF text extraction, OCR, dictionary-based acronym expansion, extractive summarisation and a basic keyword-based safety filter.
+### 8. Conclusion
 
-Although SLM training and several evaluation requirements remain incomplete, the prototype provides a foundation for further development. All reported results are limited to the tests actually performed, and no unverified model performance claims are made.
+The project demonstrates a working offline prototype for selected defence acronym expansion, extractive document summarization and basic safety filtering.
+
+The acronym test suite achieved 100% exact-match accuracy on its prepared test cases, and the basic demo functions passed manual checks.
+
+However, the implementation does not yet meet all requirements of a trained Small Language Model. The remaining limitations and incomplete evaluations are disclosed honestly.
