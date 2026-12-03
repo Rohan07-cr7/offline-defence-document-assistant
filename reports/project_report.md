@@ -124,3 +124,27 @@ The project demonstrates a working offline prototype for selected defence acrony
 The acronym test suite achieved 100% exact-match accuracy on its prepared test cases, and the basic demo functions passed manual checks.
 
 However, the implementation does not yet meet all requirements of a trained Small Language Model. The remaining limitations and incomplete evaluations are disclosed honestly.
+
+### 9. Incomplete Requirements and Reasons
+
+The following assignment requirements could not be completed within the available time:
+
+1. **SLM Training:** A Small Language Model was not trained or fine-tuned due to limited development time and compute resources.
+
+2. **Baseline Comparison:** Comparison with an untrained base model and an open 7B–14B instruction model was not performed.
+
+3. **Summary Evaluation:** ROUGE, BERTScore and hallucination-rate measurements remain pending.
+
+4. **Performance Benchmarking:** GPU memory consumption and CPU inference speed were not measured.
+
+5. **Contextual Acronym Expansion:** The current implementation uses dictionary-based matching and does not resolve ambiguous acronyms using context.
+
+6. **Safety Evaluation:** A complete evaluation of all 25 prepared safety prompts remains pending. Only three manual functional checks were completed.
+
+**Reason for Incomplete Work:**
+
+The project was developed within a limited timeframe and with limited computing resources. Priority was given to building a functional offline prototype, preparing the documentation, creating test cases and demonstrating the core features.
+
+**Future Work:**
+
+With additional time and access to a suitable GPU, the next steps would be SLM fine-tuning, baseline comparisons, contextual acronym expansion, complete safety testing and quantitative performance evaluation.
