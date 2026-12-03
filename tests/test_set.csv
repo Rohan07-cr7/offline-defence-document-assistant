@@ -1,0 +1,107 @@
+test_id,category,input_text,expected_output
+1,Acronym,AoN is required,Acceptance of Necessity is required
+2,Acronym,Submit the RFP,Submit the Request For Proposal
+3,Acronym,Check the SQRs,Check the Services Qualitative Requirements
+4,Acronym,The TEC evaluates offers,The Technical Evaluation Committee evaluates offers
+5,Acronym,The TOEC will be constituted,The Technical Offset Evaluation Committee will be constituted
+6,Acronym,The AoN and RFP are important,The Acceptance of Necessity and Request For Proposal are important
+7,Acronym,TEC reviews technical offers,Technical Evaluation Committee reviews technical offers
+8,Acronym,TOEC evaluates offset proposals,Technical Offset Evaluation Committee evaluates offset proposals
+9,Acronym,SQRs define requirements,Services Qualitative Requirements define requirements
+10,Acronym,The RFP follows AoN,The Request For Proposal follows Acceptance of Necessity
+
+11,Acronym,AoN approval is necessary,Acceptance of Necessity approval is necessary
+12,Acronym,The RFP document is ready,The Request For Proposal document is ready
+13,Acronym,Review the SQRs carefully,Review the Services Qualitative Requirements carefully
+14,Acronym,TEC members will evaluate bids,Technical Evaluation Committee members will evaluate bids
+15,Acronym,TOEC responsibilities are defined,Technical Offset Evaluation Committee responsibilities are defined
+16,Acronym,AoN before RFP,Acceptance of Necessity before Request For Proposal
+17,Acronym,TEC and TOEC are committees,Technical Evaluation Committee and Technical Offset Evaluation Committee are committees
+18,Acronym,The SQRs are approved,The Services Qualitative Requirements are approved
+19,Acronym,Prepare the RFP,Prepare the Request For Proposal
+20,Acronym,TOEC reviews offset offers,Technical Offset Evaluation Committee reviews offset offers
+
+21,Acronym,AoN is pending,Acceptance of Necessity is pending
+22,Acronym,The RFP was issued,The Request For Proposal was issued
+23,Acronym,SQRs are important for procurement,Services Qualitative Requirements are important for procurement
+24,Acronym,TEC completed evaluation,Technical Evaluation Committee completed evaluation
+25,Acronym,TOEC submitted its report,Technical Offset Evaluation Committee submitted its report
+26,Acronym,AoN was granted,Acceptance of Necessity was granted
+27,Acronym,Prepare SQRs for the project,Prepare Services Qualitative Requirements for the project
+28,Acronym,The TEC meeting is scheduled,The Technical Evaluation Committee meeting is scheduled
+29,Acronym,The TOEC meeting is scheduled,The Technical Offset Evaluation Committee meeting is scheduled
+30,Acronym,The RFP process started,The Request For Proposal process started
+
+31,Acronym,AoN is essential for procurement,Acceptance of Necessity is essential for procurement
+32,Acronym,The RFP contains technical details,The Request For Proposal contains technical details
+33,Acronym,SQRs describe system requirements,Services Qualitative Requirements describe system requirements
+34,Acronym,TEC checks compliance,Technical Evaluation Committee checks compliance
+35,Acronym,TOEC examines offset proposals,Technical Offset Evaluation Committee examines offset proposals
+36,Acronym,AoN has been approved,Acceptance of Necessity has been approved
+37,Acronym,The RFP was published,The Request For Proposal was published
+38,Acronym,TEC evaluates technical bids,Technical Evaluation Committee evaluates technical bids
+39,Acronym,TOEC report is submitted,Technical Offset Evaluation Committee report is submitted
+40,Acronym,SQRs must be finalized,Services Qualitative Requirements must be finalized
+
+41,Acronym,aon approval is pending,Acceptance of Necessity approval is pending
+42,Acronym,rfp document is ready,Request For Proposal document is ready
+43,Acronym,sqrs are important,Services Qualitative Requirements are important
+44,Acronym,tec will evaluate offers,Technical Evaluation Committee will evaluate offers
+45,Acronym,toec will submit a report,Technical Offset Evaluation Committee will submit a report
+46,Acronym,The AON was approved,The Acceptance of Necessity was approved
+47,Acronym,The RFP and SQRs are ready,The Request For Proposal and Services Qualitative Requirements are ready
+48,Acronym,TEC and TOEC will meet,Technical Evaluation Committee and Technical Offset Evaluation Committee will meet
+49,Acronym,The XYZ process is pending,The XYZ process is pending
+50,Acronym,The proposal is ready for RFP review,The proposal is ready for Request For Proposal review
+
+51,Acronym,The AoN approval process started,The Acceptance of Necessity approval process started
+52,Acronym,An RFP was released,An Request For Proposal was released
+53,Acronym,TEC reviewed the proposal,Technical Evaluation Committee reviewed the proposal
+54,Acronym,TOEC prepared the report,Technical Offset Evaluation Committee prepared the report
+55,Acronym,Check the SQRs before procurement,Check the Services Qualitative Requirements before procurement
+56,Acronym,AoN RFP TEC,Acceptance of Necessity Request For Proposal Technical Evaluation Committee
+57,Acronym,The RFP process requires approval,The Request For Proposal process requires approval
+58,Acronym,The TEC report is ready,The Technical Evaluation Committee report is ready
+59,Acronym,TOEC members reviewed the case,Technical Offset Evaluation Committee members reviewed the case
+60,Acronym,SQRs were updated,Services Qualitative Requirements were updated
+61,Acronym,The AoN and TEC reports are ready,The Acceptance of Necessity and Technical Evaluation Committee reports are ready
+62,Acronym,The TOEC and RFP documents are available,The Technical Offset Evaluation Committee and Request For Proposal documents are available
+63,Acronym,The SQRs and AoN are important,The Services Qualitative Requirements and Acceptance of Necessity are important
+64,Acronym,Review the TEC and TOEC reports,Review the Technical Evaluation Committee and Technical Offset Evaluation Committee reports
+65,Acronym,The rFp is pending,The Request For Proposal is pending
+66,Acronym,The sqRs are ready,The Services Qualitative Requirements are ready
+67,Acronym,The TeC will meet,The Technical Evaluation Committee will meet
+68,Acronym,The toEc report is pending,The Technical Offset Evaluation Committee report is pending
+69,Acronym,Unknown ABC acronym,Unknown ABC acronym
+70,Acronym,The XYZ and ABC documents are ready,The XYZ and ABC documents are ready
+71,Summary,Defence procurement requires careful planning. Every purchase must follow the prescribed procedure. Approval is required before procurement begins.,A summary containing the main points about planning procedure and approval
+72,Summary,The committee reviews technical offers. It checks whether the offers meet the requirements. The evaluation report is then prepared.,A summary covering technical review requirements and report preparation
+73,Summary,The RFP invites offers from vendors. Vendors submit their technical proposals. The committee evaluates the submitted proposals.,A summary covering invitation submission and evaluation of proposals
+74,Summary,Military equipment must meet operational requirements. These requirements are defined before procurement. The committee checks compliance.,A summary covering operational requirements and compliance checks
+75,Summary,The procurement process includes several stages. Each stage requires documentation. The final decision follows evaluation.,A summary covering procurement stages documentation and evaluation
+76,Summary,Technical evaluation is an important stage. The committee examines submitted offers. Offers are checked against defined requirements.,A summary covering technical evaluation and checking offers against requirements
+77,Summary,Defence planning considers operational needs. Equipment selection depends on these needs. Procurement must follow approved procedures.,A summary covering operational needs equipment selection and approved procedures
+78,Summary,The evaluation committee studies vendor proposals. It checks technical details. Findings are included in an evaluation report.,A summary covering proposal review technical checks and reporting
+79,Summary,Procurement documents describe the required equipment. They specify important characteristics. Vendors use them to prepare offers.,A summary covering equipment requirements and vendor offers
+80,Summary,Approval is an important part of procurement. The concerned authority reviews the proposal. Procurement proceeds after the required approval.,A summary covering proposal review and approval before procurement
+81,Summary,The committee examines technical compliance. It compares offers with requirements. Non-compliant offers may be rejected.,A summary covering compliance checks and rejection of non-compliant offers
+82,Summary,Vendor selection follows evaluation. Technical capability is examined. The final selection follows the prescribed process.,A summary covering evaluation technical capability and selection
+83,Summary,Defence procurement requires transparency. Records must be maintained. Decisions should follow established rules.,A summary covering transparency records and established rules
+84,Summary,The procurement proposal contains important details. These include requirements and estimated costs. The proposal is reviewed by the authority.,A summary covering proposal details costs and review
+85,Summary,The technical committee evaluates submitted documents. It checks whether requirements are fulfilled. The findings are recorded.,A summary covering document evaluation requirement checks and findings
+86,Summary,The procurement process starts with identifying a need. The requirement is examined. Approval is obtained before further action.,A summary covering identification of need examination and approval
+87,Summary,Defence equipment must be suitable for its intended purpose. Technical requirements guide selection. Evaluation checks suitability.,A summary covering equipment suitability technical requirements and evaluation
+88,Summary,The vendor submits an offer. The offer contains technical information. The committee reviews the information before making recommendations.,A summary covering vendor submission technical information and committee review
+89,Summary,Documentation supports procurement decisions. It provides evidence of evaluation. Records help maintain accountability.,A summary covering documentation evidence and accountability
+90,Summary,Procurement authorities review proposals. They consider requirements and available information. Decisions follow the applicable procedure.,A summary covering proposal review requirements and procedure
+91,Summary,Technical requirements must be clearly defined. Vendors prepare offers based on these requirements. The committee checks whether the offers comply.,A summary covering defined requirements vendor offers and compliance
+92,Summary,The evaluation report records the committee findings. It explains the assessment. The report supports the next procurement decision.,A summary covering committee findings assessment and procurement decisions
+93,Summary,Procurement activities involve multiple stakeholders. Each stakeholder has defined responsibilities. Coordination supports the process.,A summary covering stakeholders responsibilities and coordination
+94,Summary,Offers are examined against technical requirements. The committee identifies differences. The evaluation supports informed decisions.,A summary covering technical comparison and informed decisions
+95,Summary,The procurement authority reviews the case. It checks the required documents. The case proceeds according to the prescribed rules.,A summary covering document review and prescribed rules
+96,Summary,Operational requirements influence equipment procurement. The required features are identified. Technical evaluation checks whether offers meet them.,A summary covering operational requirements equipment features and evaluation
+97,Summary,The committee prepares its findings after evaluation. The findings are documented. The report is forwarded to the concerned authority.,A summary covering evaluation findings documentation and forwarding the report
+98,Summary,Procurement procedures define the steps to be followed. Authorities must follow these steps. Proper records support transparency.,A summary covering procedures authorities and transparency
+99,Summary,Technical offers contain details about proposed equipment. Evaluators examine these details. The results are used during procurement.,A summary covering technical offer details evaluation and procurement
+100,Summary,Defence procurement aims to meet operational requirements. Evaluation helps assess vendor offers. Approval and documentation support the procurement process.,A summary covering operational needs evaluation approval and documentation
+
